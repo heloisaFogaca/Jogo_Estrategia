@@ -72,7 +72,7 @@ public class Tabuleiro {
                     if (unidade != null) {
                         tabuleiro += "|" + unidade + "|";
                     } else if (marcacao != null) {
-                        tabuleiro += ("|" + marcacao + "|");
+                        tabuleiro += ("| " + marcacao + " |");
                     } else {
                         tabuleiro += ("|   |");
                     }

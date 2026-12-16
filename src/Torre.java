@@ -14,6 +14,7 @@ public class Torre extends Unidade{
 
     @Override
     public String toString() {
-        return " T ";
+        // inicial da cor + número da posição (o mesmo que o jogador digita)
+        return String.format("%s%02d", cor.substring(0, 1), getPosicao().getNumero() + 1);
     }
 }
