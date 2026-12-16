@@ -18,9 +18,11 @@ public class Partida {
         // o primeiro jogador fica com as torres brancas e o segundo com as pretas
         if (j1 != null) {
             j1.setCor("Branco");
+            j1.setPontos(0);
         }
         if (j2 != null) {
             j2.setCor("Preto");
+            j2.setPontos(0);
         }
     }
 
