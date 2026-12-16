@@ -1,5 +1,5 @@
 public class Telepatia extends Poder{
     public Telepatia() {
-        super("Telepatía", 2, 2);
+        super("Telepatia", 2, 2);
     }
 }
