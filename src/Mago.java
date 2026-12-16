@@ -3,7 +3,7 @@ import java.util.ArrayList;
 public abstract class Mago {
     private int vida;
     private boolean escudoAtivo;
-    private ArrayList<Poder> poderes;
+    private ArrayList<Poder> poderes = new ArrayList<>();
     private Poder poderSelecionado;
 
     public void setPoderSelecionado(int poderSelecionado) {
