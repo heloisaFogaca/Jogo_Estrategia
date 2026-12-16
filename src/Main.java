@@ -197,25 +197,24 @@ public class Main {
     }
 
     private static boolean verificaVitoriaRodada(Unidade torre) {
-        Jogador j1 = partida.jogadorTurno(), j2 = partida.adversarioTurno();
-        if (j1.getMago().getVida() <= 0) {
-            System.out.println("O dono da torre venceu a batalha!");
-            return true;
-        } else if (j2.getMago().getVida() <= 0) {
-            System.out.println("Jogador " + j1.getNome() + " venceu a batalha!");
-            j1.vencerBatalha(torre);
-            j1.setPontos(j1.getPontos() + 1);
-            return true;
+        Jogador vencedor = partida.vencedorDaBatalha();
+        if (vencedor == null) {
+            return false;
         }
-        return false;
+        if (vencedor == partida.jogadorRodada()) {
+            System.out.println("Jogador " + vencedor.getNome() + " venceu a batalha e conquistou a torre!");
+            partida.conquistarTorre(vencedor, torre);
+        } else {
+            System.out.println("Jogador " + vencedor.getNome() + " defendeu a torre!");
+        }
+        return true;
     }
 
     private static boolean verificarVitoriaPartida() {
-        for (Jogador jogador : partida.getJogadores()) {
-            if (jogador.getPontos() == 7) {
-                System.out.println("O jogador " + jogador.getNome() + " venceu o jogo!");
-                return true;
-            }
+        Jogador vencedor = partida.vencedorDaPartida();
+        if (vencedor != null) {
+            System.out.println("O jogador " + vencedor.getNome() + " venceu o jogo!");
+            return true;
         }
         return false;
     }

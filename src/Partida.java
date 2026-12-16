@@ -63,6 +63,42 @@ public class Partida {
 
     }
 
+    public static final int TORRES_PARA_VENCER = 7;
+
+    /**
+     * Quem venceu a batalha da rodada: o atacante, se o mago do dono da
+     * torre chegou a zero de vida; o dono da torre, se foi o mago do
+     * atacante; ou null se a batalha ainda não acabou.
+     */
+    public Jogador vencedorDaBatalha() {
+        Jogador atacante = jogadorRodada();
+        Jogador dono = adversarioRodada();
+        if (dono.getMago().getVida() <= 0) {
+            return atacante;
+        }
+        if (atacante.getMago().getVida() <= 0) {
+            return dono;
+        }
+        return null;
+    }
+
+    public void conquistarTorre(Jogador jogador, Unidade torre) {
+        jogador.vencerBatalha(torre);
+        jogador.setPontos(jogador.getPontos() + 1);
+    }
+
+    /**
+     * Vence a partida quem conquistar todas as torres do adversário.
+     */
+    public Jogador vencedorDaPartida() {
+        for (Jogador jogador : jogadores) {
+            if (jogador.getPontos() >= TORRES_PARA_VENCER) {
+                return jogador;
+            }
+        }
+        return null;
+    }
+
     public Tabuleiro getTabuleiro() {
         return tabuleiro;
     }
