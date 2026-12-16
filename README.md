@@ -30,11 +30,12 @@ Cada poder tem um elemento, um dano e uma quantidade de turnos de congelamento:
 
 ## Como funciona
 
-1. Cadastre dois jogadores no menu
-2. Cada jogador escolhe um mago e recebe uma cor (branco ou preto)
-3. O tabuleiro é montado com torres de cada cor
-4. A cada turno, o jogador escolhe um poder para atacar o adversário
-5. Vence quem zerar a vida do mago adversário
+1. Cadastre dois jogadores no menu e inicie a partida fazendo login com os dois
+2. O primeiro jogador fica com as torres brancas (`B`) e o segundo com as pretas (`P`). Cada lado tem 7 torres, e o número ao lado da letra é a posição no tabuleiro
+3. A cada rodada, um jogador escolhe uma torre do adversário para atacar e os dois escolhem um mago
+4. Os magos se atacam em turnos alternados, escolhendo entre o ataque básico e os poderes
+5. Se o mago do dono da torre morrer, o atacante conquista a torre (marcada com `X`) e ganha 1 ponto. Se o mago do atacante morrer, a torre foi defendida
+6. Vence quem conquistar as 7 torres do adversário
 
 ## Estrutura
 
@@ -67,7 +68,7 @@ Ou abra a pasta no IntelliJ IDEA e execute a classe `Main`.
 
 ## Testes
 
-Os testes ficam na pasta `test/` e usam **JUnit 4**. Eles conferem a vida e os poderes de cada mago, o dano de cada poder e se os ataques tiram a vida certa do adversário.
+Os testes ficam na pasta `test/` e usam **JUnit 4**. Eles conferem a vida e os poderes de cada mago, o dano de cada poder, se os ataques tiram a vida certa do adversário e as regras da partida: cores, turnos, quem vence cada batalha e quem vence o jogo.
 
 No IntelliJ: marque a pasta `test` como *Test Sources Root*, adicione o JUnit 4 ao projeto (a IDE oferece isso ao abrir um teste) e rode com o botão de play.
 
@@ -75,7 +76,7 @@ Pelo terminal, com os jars `junit-4.13.2.jar` e `hamcrest-core-1.3.jar` na pasta
 
 ```bash
 javac -cp "lib/*" -d build src/*.java test/*.java
-java -cp "build:lib/*" org.junit.runner.JUnitCore PoderTest MagoTest
+java -cp "build:lib/*" org.junit.runner.JUnitCore PoderTest MagoTest PartidaTest
 ```
 
 ---
