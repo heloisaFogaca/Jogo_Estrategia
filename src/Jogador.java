@@ -71,7 +71,6 @@ public class Jogador {
 
     @Override
     public String toString() {
-        return "\nNome:" + nome +
-                "\nSenha:" + senha;
+        return "Nome: " + nome + " | Pontos: " + pontos;
     }
 }
