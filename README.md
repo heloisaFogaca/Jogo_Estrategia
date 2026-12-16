@@ -14,7 +14,7 @@ Projeto feito para praticar **programação orientada a objetos em Java**: heran
 | Mago | Vida | Poderes |
 | --- | --- | --- |
 | Gandalf | 150 | Ataque (18), Fogo, Relâmpago |
-| Saruman | 140 | Ataque (20), Gelo |
+| Saruman | 140 | Ataque (20), Gelo, Mente |
 | Galadriel | 130 | Ataque (15), Luz, Telepatia |
 
 Cada poder tem um elemento, um dano e uma quantidade de turnos de congelamento:
