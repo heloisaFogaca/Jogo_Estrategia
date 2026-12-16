@@ -65,6 +65,19 @@ java Main
 
 Ou abra a pasta no IntelliJ IDEA e execute a classe `Main`.
 
+## Testes
+
+Os testes ficam na pasta `test/` e usam **JUnit 4**. Eles conferem a vida e os poderes de cada mago, o dano de cada poder e se os ataques tiram a vida certa do adversário.
+
+No IntelliJ: marque a pasta `test` como *Test Sources Root*, adicione o JUnit 4 ao projeto (a IDE oferece isso ao abrir um teste) e rode com o botão de play.
+
+Pelo terminal, com os jars `junit-4.13.2.jar` e `hamcrest-core-1.3.jar` na pasta `lib/`:
+
+```bash
+javac -cp "lib/*" -d build src/*.java test/*.java
+java -cp "build:lib/*" org.junit.runner.JUnitCore PoderTest MagoTest
+```
+
 ---
 
 Desenvolvido por [Heloísa Fogaça](https://github.com/heloisaFogaca).

@@ -21,3 +21,7 @@ bin/
 ### Sistema ###
 .DS_Store
 Thumbs.db
+
+### Build e dependências locais ###
+build/
+lib/
