@@ -6,7 +6,7 @@ public class MagoSaruman extends Mago {
         super(140);
         addPoder(new DanoPadrao(20));
         addPoder(new Gelo());
-        addPoder(new Gelo());
+        addPoder(new Mente());
     }
 
     @Override
