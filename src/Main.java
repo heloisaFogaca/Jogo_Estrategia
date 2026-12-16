@@ -4,7 +4,6 @@ import java.util.Scanner;
 public class Main {
     private static Scanner scanner = new Scanner(System.in);
     static boolean jogoAcabou = false;
-    //    static Tabuleiro tabuleiro = new Tabuleiro();
     static Partida partida = new Partida(null, null);
 
     public static void main(String[] args) {
