@@ -15,6 +15,13 @@ public class Partida {
         this.tabuleiro = new Tabuleiro();
         this.jogadores.add(j1);
         this.jogadores.add(j2);
+        // o primeiro jogador fica com as torres brancas e o segundo com as pretas
+        if (j1 != null) {
+            j1.setCor("Branco");
+        }
+        if (j2 != null) {
+            j2.setCor("Preto");
+        }
     }
 
     public Jogador jogadorTurno() {
