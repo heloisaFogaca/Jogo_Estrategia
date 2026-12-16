@@ -3,7 +3,6 @@ import java.util.Scanner;
 
 public class Main {
     private static Scanner scanner = new Scanner(System.in);
-    static boolean jogoAcabou = false;
     static Partida partida = new Partida(null, null);
 
     public static void main(String[] args) {
@@ -104,11 +103,7 @@ public class Main {
 
     private static void iniciarPartida() {
         loginJogadores();
-        do {
-            System.out.println(partida.getTabuleiro());
-            pedirBatalha();
-            jogoAcabou = verificarVitoriaPartida();
-        } while (!jogoAcabou);
+        pedirBatalha();
     }
 
     private static Unidade escolherUnidade() {
@@ -126,6 +121,7 @@ public class Main {
 
     private static void pedirBatalha() {
         do {
+            System.out.println(partida.getTabuleiro());
             Jogador j1 = partida.jogadorRodada(), j2 = partida.adversarioRodada();
             System.out.println("Pontuação jogadores:\n"
                     + j1.getNome() + ": " + j1.getPontos() + "\n"
