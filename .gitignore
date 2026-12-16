@@ -1,0 +1,23 @@
+### Java ###
+*.class
+*.log
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+out/
+.idea/
+*.iml
+
+### Eclipse ###
+bin/
+.classpath
+.project
+.settings/
+
+### VS Code ###
+.vscode/
+
+### Sistema ###
+.DS_Store
+Thumbs.db
