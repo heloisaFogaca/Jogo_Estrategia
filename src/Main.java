@@ -189,9 +189,14 @@ public class Main {
 
     private static void escolherAtaque(Mago magoJogador) {
         int opcao;
-        System.out.println("1- Ataque\n" + magoJogador.poderes());
-
-        opcao = scanner.nextInt();
+        int quantidadePoderes = magoJogador.getPoderes().size();
+        do {
+            System.out.println("1- Ataque\n" + magoJogador.poderes());
+            opcao = scanner.nextInt();
+            if (opcao < 1 || opcao > quantidadePoderes) {
+                System.out.println("Opção inválida!");
+            }
+        } while (opcao < 1 || opcao > quantidadePoderes);
 
         magoJogador.setPoderSelecionado(opcao - 1);
     }
