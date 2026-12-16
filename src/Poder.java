@@ -12,4 +12,12 @@ public abstract class Poder {
     public int getDano() {
         return dano;
     }
+
+    public String getElemento() {
+        return elemento;
+    }
+
+    public int getTurnosDeCongelamento() {
+        return turnosDeCongelamento;
+    }
 }
